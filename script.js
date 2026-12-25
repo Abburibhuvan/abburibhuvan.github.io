@@ -45,7 +45,11 @@ if('IntersectionObserver' in window){
 document.querySelector('#resume').onclick=()=>{
   const lines=['ABBURI BHUVAN',document.querySelector('.intro h2').innerText.replace(/\n/g,' '),
     'bhuvanabburi@gmail.com',...[...document.querySelectorAll('.social a')].slice(0,2).map(a=>a.href),
-    '', 'EDUCATION','B.Tech | The Apollo University, Chittoor, India','','SKILLS'];
+    '', 'EDUCATION AND EXPERIENCE'];
+  for(const entry of document.querySelectorAll('.timeline > div')){
+    lines.push(...Array.from(entry.children,el=>el.textContent),'');
+  }
+  lines.push('SKILLS');
   for(const group of document.querySelectorAll('.groups div'))lines.push(group.innerText.replace(/\n+/g,' — '));
   lines.push('','PROJECTS');
   for(const card of document.querySelectorAll('article')){
