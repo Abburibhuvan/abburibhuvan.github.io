@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Abburi Bhuvan — Frontend Developer &amp; Aspiring Data Scientist</title>
-<meta name="description" content="Explore Abburi Bhuvan’s frontend development and data science projects, including Lecture Lens and Social Network Recommender.">
+<title>Abburi Bhuvan — Data Science, AI &amp; Machine Learning</title>
+<meta name="description" content="Explore Abburi Bhuvan’s work in multilingual search, electricity demand forecasting and customer analytics.">
 <link rel="stylesheet" href="style.css">
 <script defer src="script.js"></script>
 </head>
@@ -26,11 +26,11 @@
 <div class="intro">
 <div class="label">Hello, I’m</div>
 <h1>Abburi Bhuvan<span>.</span></h1>
-<h2>Frontend Developer <span>&amp;</span><br>Aspiring Data Scientist</h2>
-<p>I build web interfaces and explore patterns in data to make information easier to use.</p>
+<h2>Data Science, AI <span>&amp;</span><br>Machine Learning</h2>
+<p>I work on multilingual lecture search, electricity demand forecasting and customer analytics.</p>
 <div class="actions">
 <a class="primary" href="#projects">View Projects <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-<button id="resume"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download Resume</button>
+<a id="resume" href="Abburi-Bhuvan-Resume.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download Resume</a>
 </div>
 <div class="social">
 <a href="https://github.com/Abburibhuvan" aria-label="GitHub"><svg><use href="#github"/></svg></a>
@@ -42,35 +42,47 @@
 </section>
 <section id="about" class="split">
 <div><div class="label">01 / Profile</div><h2>About me<span>.</span></h2></div>
-<div><p>I’m Bhuvan, a final-year B.Tech student in Computer Science and Engineering at The Apollo University in Chittoor, India. I’m interested in how people find information, from a specific moment in a lecture to a friend they might know.</p><p>My goal is to bring frontend development and data science together so people can explore complex data through simple interfaces.</p></div>
+<div><p>I’m Bhuvan, a final-year Computer Science and Engineering student at The Apollo University in Chittoor. During my internship at Zidio Development, I worked with over a million retail records to find out when sales and revenue peaked.</p>
+<p>I’m interested in how well models work on new data. For Lecture Lens, I tested search results in English and Hindi. For EnerVerse, I compared battery charging schedules across 549 days of historical data.</p></div>
 </section>
 <section id="skills"><div class="label">02 / Toolkit</div><h2>Skills<span>.</span></h2>
 <div class="groups">
-<div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript</p></div>
-<div><h3>Data analysis</h3><p>Pandas · NumPy · Matplotlib</p></div>
-<div><h3>Languages &amp; databases</h3><p>Python · C · MySQL</p></div>
+<div><h3>Programming &amp; data</h3><p>Python · SQL · C++ · pandas · NumPy · MySQL · PostgreSQL</p></div>
+<div><h3>Machine learning</h3><p>scikit-learn · XGBoost · Feature engineering · Time series forecasting · K-means clustering</p></div>
+<div><h3>AI &amp; language</h3><p>Retrieval-augmented generation (RAG) · Vector search · BM25 · BGE-M3 · Whisper · Llama 3.2</p></div>
+<div><h3>Data science</h3><p>Exploratory data analysis · Customer segmentation · Backtesting · Model evaluation</p></div>
+<div><h3>Development tools</h3><p>FastAPI · Docker · Git · GitHub Actions · pytest</p></div>
+<div><h3>Visualization</h3><p>Streamlit · Matplotlib · Seaborn</p></div>
 </div></section>
 <section id="projects"><div class="label">03 / Portfolio</div><h2>Selected projects<span>.</span></h2>
 <div class="cards">
 <article>
 <svg class="cover" viewBox="0 0 500 230" role="img" aria-label="Lecture Lens illustration of a video player and transcript"><rect width="500" height="230" fill="#ffb284"/><g transform="rotate(-5 250 115)"><rect x="104" y="25" width="292" height="180" rx="14" fill="#16293c"/><path d="M134 175h232" stroke="#849aaa" stroke-width="5"/><path d="M134 175h96" stroke="#ff7138" stroke-width="5"/><circle cx="226" cy="175" r="7" fill="white"/><path d="M208 70v62l50-31Z" fill="#fff6e9"/><rect x="307" y="53" width="128" height="90" rx="9" fill="#fff6e9"/><path d="M327 76h50M327 98h87M327 119h68" stroke="#20354a" stroke-width="6" stroke-linecap="round"/></g></svg>
-<h3>Lecture Lens</h3><p>Search lecture transcripts and slides, ask questions about a lesson, and jump to the recording behind an answer.</p><small>JavaScript · HTML · CSS · Python · FastAPI</small>
-<a href="https://github.com/Abburibhuvan/Lecture-Lens">View on GitHub ↗</a>
-</article>
-<article>
-<svg class="cover" viewBox="0 0 500 230" role="img" aria-label="Network diagram showing two people linked by mutual friends"><rect width="500" height="230" fill="#20364b"/><path d="M68 60 155 115 65 183M155 115 250 46 345 115 250 184 155 115H345L422 51M345 115 438 174M250 46V184" stroke="#99b7c6" stroke-width="2" fill="none"/><g fill="#fff3da"><circle cx="68" cy="60" r="10"/><circle cx="65" cy="183" r="9"/><circle cx="422" cy="51" r="12"/><circle cx="438" cy="174" r="8"/><circle cx="250" cy="46" r="17"/><circle cx="250" cy="184" r="17"/></g><g id="person"><circle cx="155" cy="115" r="36" fill="#ff7739"/><circle cx="155" cy="105" r="10" fill="white"/><path d="M136 134a19 16 0 0 1 38 0" fill="white"/></g><use href="#person" x="190"/></svg>
-<h3>Social Network Recommender</h3><p>Clean social network records, map friendships, and suggest people a user may know based on mutual friends.</p><small>Python · Jupyter Notebook · JSON</small>
-<a href="https://github.com/Abburibhuvan/social-network-recommender">View on GitHub ↗</a>
-</article>
+<h3>Lecture Lens</h3><p>Students can ask a question and replay the lecture clip that supports the answer. Combining keyword and vector search raised <strong>Recall@5 from 85% to 90%</strong>.</p>
+<small>FastAPI · faster-whisper · Llama 3.2 · Docker</small>
+<details><summary>How I tested search</summary><p>I compared BM25 with a hybrid search using BGE-M3 embeddings on 60 held-out queries in English and Hindi across 18 lectures. I also tested citation links, course permissions and retries after indexing failures.</p></details>
+<a href="https://github.com/Abburibhuvan/Lecture-Lens" aria-label="View Lecture Lens on GitHub">View on GitHub ↗</a></article>
+<article><svg class="cover" viewBox="0 0 500 230" role="img" aria-label="Illustration of electricity demand and battery charging"><rect width="500" height="230" fill="#193348"/><path d="M40 55H460M40 115H460M40 175H460" stroke="#476479"/><path d="M0 163L70 138 105 150 165 70 211 105 240 83 315 168 403 62 440 96 500 71" fill="none" stroke="#ff9054" stroke-width="6"/><rect x="188" y="78" width="125" height="74" rx="12" fill="#fff1d9"/><path d="M313 104h9v22h-9" fill="#fff1d9"/><path d="M211 92v46m25-46v46m25-46v46" stroke="#206c6a" stroke-width="17"/></svg>
+<h3>EnerVerse</h3><p>I forecast hourly electricity demand and optimized battery charging. A 549-day backtest showed <strong>€1,361 in simulated savings</strong> over a rule-based schedule while respecting all battery constraints.</p>
+<small>XGBoost · OR-Tools · Linear programming</small>
+<details><summary>Forecast evaluation</summary><p>I split the data by date and used 18 features, including weather, recent demand and the grid operator’s forecast. After calibration by hour of day, the 90% prediction intervals covered actual demand in 91.4% of 13,171 test hours.</p></details>
+<a href="mailto:bhuvanabburi@gmail.com?subject=EnerVerse%20project">Ask about EnerVerse ↗</a></article>
+<article><svg class="cover" viewBox="0 0 500 230" role="img" aria-label="Retail dashboard with sales bars and customer segments"><rect width="500" height="230" fill="#a3cdc3"/><g transform="rotate(5 250 115)"><rect x="95" y="26" width="310" height="178" rx="14" fill="#fff9ed"/><path d="M120 56H223" stroke="#1c364b" stroke-width="10"/><path d="M136 169v-43m35 43V92m35 77v-60m35 60V78" stroke="#22766b" stroke-width="21"/><circle cx="326" cy="120" r="42" fill="none" stroke="#193348" stroke-width="22"/><circle cx="326" cy="120" r="42" fill="none" stroke="#ff7739" stroke-width="22" stroke-dasharray="94 200"/></g></svg>
+<h3>RetailPulse</h3><p>I grouped 5,878 customers by how recently, how often and how much they spent. The two groups with the highest average spend generated <strong>26.9% of revenue</strong> from just 42 customers.</p>
+<small>SQL · K-means · Streamlit</small>
+<details><summary>Dashboard features</summary><p>I wrote SQL queries to track monthly revenue and repeat purchases. The dashboard lets users compare sales across countries, products and customer segments.</p></details>
+<a href="https://github.com/Abburibhuvan/RetailPulse-Copy" aria-label="View RetailPulse on GitHub">View on GitHub ↗</a></article>
 </div></section>
 <section id="experience" class="split"><div><div class="label">04 / Journey</div><h2>Education &amp;<br>experience<span>.</span></h2></div>
 <div class="timeline">
-<div><small>2023 – 2027</small><h3>B.Tech in Computer Science and Engineering</h3><p>The Apollo University, Chittoor, India</p></div>
-<div><small>May – July 2026</small><h3>Data Science &amp; Analytics Intern</h3><p><strong>Zidio Development</strong></p><p>I used Python and pandas to clean 1.07 million Online Retail II records, retaining 779,425 line items for analysis. Thursdays accounted for 21.6% of sales, and revenue peaked between noon and 1 p.m.</p></div>
-<div><small>Education</small><h3>Computer Science</h3><p>Bhashyam College of Education (BCE), Guntur</p></div>
+<div><small>2023 – 2027 (expected)</small><h3>B.Tech in Computer Science and Engineering</h3><p>The Apollo University, Chittoor, Andhra Pradesh, India</p><p><strong>GPA 9.8/10</strong></p></div>
+<div><small>May – July 2026</small><h3>Data Science &amp; Analytics Intern</h3><p><strong>Zidio Development</strong></p><p>I cleaned 1.07 million Online Retail II records with Python and pandas. After removing duplicates, invalid sales and entries without customer IDs, I retained 779,425 line items.</p><p>Using Matplotlib and Seaborn, I found that Thursdays accounted for 21.6% of sales and revenue peaked between noon and 1 p.m.</p></div>
+<div><small>2021 – 2023</small><h3>Higher Secondary Education</h3><p>Bhashyam Junior College · <strong>92%</strong></p></div>
 </div></section>
-<section id="contact"><div class="label">05 / Contact</div><h2>Let’s connect<span>.</span></h2>
-<p>Have a project or opportunity in mind?</p>
+<section id="activities" class="split"><div><div class="label">05 / Activities</div><h2>Leadership &amp;<br>hackathons<span>.</span></h2></div>
+<div><h3>Class Representative</h3><p>I shared course updates with classmates and brought their questions to faculty.</p><h3>Hackathon participation</h3><p>Flipkart GRiD 8.0 · Adobe India Hackathon · Hack with Bengaluru 2.0 · Razorpay</p></div></section>
+<section id="contact"><div class="label">06 / Contact</div><h2>Let’s connect<span>.</span></h2>
+<p>I’m open to entry-level data science and data engineering roles across India.</p>
 <div class="actions"><a class="primary" href="mailto:bhuvanabburi@gmail.com"><svg><use href="#mail"/></svg>Email me</a><a href="https://www.linkedin.com/in/bhuvan-abburi-12a2b02a7/">LinkedIn ↗</a><a href="https://github.com/Abburibhuvan">GitHub ↗</a></div>
 </section>
 </main>

@@ -24,7 +24,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&nav.classList.contains('open')){toggleMenu(false);menu.focus()}
 });
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))toggleMenu(false)});
-const sections=[...document.querySelectorAll('section')];
+const sections=[...document.querySelectorAll('section:not(#activities)')];
 function highlight(){
   const current=window.scrollY+innerHeight>=root.scrollHeight-3?sections.at(-1):
     sections.filter(s=>s.getBoundingClientRect().top<innerHeight*.32).at(-1)||sections[0];
@@ -41,27 +41,6 @@ if('IntersectionObserver' in window){
   }));
   sections.slice(1).forEach(s=>observer.observe(s));
 }
-// Replace this generated text resume with a PDF link if desired.
-document.querySelector('#resume').onclick=()=>{
-  const lines=['ABBURI BHUVAN',document.querySelector('.intro h2').innerText.replace(/\n/g,' '),
-    'bhuvanabburi@gmail.com',...[...document.querySelectorAll('.social a')].slice(0,2).map(a=>a.href),
-    '', 'EDUCATION AND EXPERIENCE'];
-  for(const entry of document.querySelectorAll('.timeline > div')){
-    lines.push(...Array.from(entry.children,el=>el.textContent),'');
-  }
-  lines.push('SKILLS');
-  for(const group of document.querySelectorAll('.groups div'))lines.push(group.innerText.replace(/\n+/g,' — '));
-  lines.push('','PROJECTS');
-  for(const card of document.querySelectorAll('article')){
-    lines.push(card.querySelector('h3').textContent,card.querySelector('p').textContent,
-      card.querySelector('small').textContent,card.querySelector('a').href,'');
-  }
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/plain;charset=utf-8'}));
-  a.download='Abburi-Bhuvan-Resume.txt';a.click();
-  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
-};
-
 // Seeded landscape, drawn once at double resolution.
 function landscape(){
   const ctx=document.querySelector('#art').getContext('2d');

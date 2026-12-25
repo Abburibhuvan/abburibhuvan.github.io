@@ -85,3 +85,11 @@ nav.open{display:grid;justify-items:start}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
+
+@media(min-width:1050px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media(min-width:801px) and (max-width:1049px){article:last-child{grid-column:1/-1;max-width:calc(50% - 14px);justify-self:center}}
+article details{margin:20px 12px 0}
+summary{cursor:pointer;font-weight:600}
+article small{letter-spacing:.02em}
+article p,.groups p{line-height:1.5}
+.timeline strong{color:var(--ink)}
