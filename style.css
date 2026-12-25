@@ -36,11 +36,11 @@ h2{font-size:clamp(38px,4vw,60px)}
 p{color:var(--sub);font-size:18px;line-height:1.65;margin:18px 0}
 .intro p{max-width:455px;width:92%}
 .actions{flex-wrap:wrap;gap:16px;margin-top:30px;font-size:15px;font-weight:600}
-.actions .primary,#resume{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 23px;border-radius:9px}
+.actions .primary,#resume-pdf{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 23px;border-radius:9px}
 .actions svg:not(.cover){width:19px;height:19px}
 .primary{background:var(--orange);color:#121e2a}
-#resume{border:1px solid var(--ink)}
-.primary:hover,#resume:hover{transform:translateY(-3px);background:var(--ink);color:var(--paper)}
+#resume-pdf{border:1px solid var(--ink)}
+.primary:hover,#resume-pdf:hover{transform:translateY(-3px);background:var(--ink);color:var(--paper)}
 .social{gap:22px;margin-top:30px}
 .social a{padding:5px 0}
 .social:after{content:"";width:68px;height:1px;background:var(--line)}
@@ -69,7 +69,7 @@ footer{padding:26px 0;color:var(--sub);font-size:14px}
 @keyframes enter{from{opacity:0;transform:translateY(16px)}}
 .visible{animation:enter .6s ease-out}
 @media(max-width:1000px){
-.wrap{width:90%}.actions{gap:10px}.actions .primary,#resume{padding:0 14px;font-size:14px}.groups{gap:16px}.intro p{font-size:16px}#home{min-height:550px}
+.wrap{width:90%}.actions{gap:10px}.actions .primary,#resume-pdf{padding:0 14px;font-size:14px}.groups{gap:16px}.intro p{font-size:16px}#home{min-height:550px}
 }
 @media(max-width:800px){
 :root{--head:68px}#menu{display:block;margin-left:12px}#theme{margin-left:auto}
@@ -80,7 +80,7 @@ nav.open{display:grid;justify-items:start}
 .split,.groups,.cards{grid-template-columns:1fr}section{padding:56px 0}.timeline{margin-left:6px}
 }
 @media(max-width:440px){
-.actions .primary,#resume{padding:0 10px;font-size:13px;height:48px;gap:6px}
+.actions .primary,#resume-pdf{padding:0 10px;font-size:13px;height:48px;gap:6px}
 #contact .actions{gap:16px}p{font-size:16px}.social{margin-top:20px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
