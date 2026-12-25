@@ -97,3 +97,21 @@ summary{cursor:pointer;font-weight:600}
 article small{letter-spacing:.02em}
 article p,.groups p{line-height:1.5}
 .timeline strong{color:var(--ink)}
+
+.lc-link{display:inline-block;margin-top:18px;font-weight:600;color:var(--accent)}
+.lc-panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,36px)}
+.lc-top,.lc-counts,.lc-chart{display:flex;align-items:baseline;justify-content:space-between}
+.lc-top{flex-wrap:wrap;gap:8px 18px;color:var(--sub)}
+.lc-top strong{font:bold 46px Arial;letter-spacing:-.05em;color:var(--ink)}
+.lc-top b{color:var(--ink)}
+.lc-chart{height:10px;border-radius:10px;overflow:hidden;gap:3px;margin:22px 0 12px;background:var(--line)}
+.lc-chart i{height:100%}
+.lc-counts{margin:0;gap:8px}
+.lc-counts dt{font-size:14px;color:var(--sub)}
+.lc-counts dd{margin:0;font-weight:700;font-size:24px}
+.lc-counts dt:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.lc-counts div:first-child dt:before,.lc-chart i:first-child{background:#219984}
+.lc-counts div:nth-child(2) dt:before,.lc-chart i:nth-child(2){background:#f5a529}
+.lc-counts div:last-child dt:before,.lc-chart i:last-child{background:#db545b}
+#lc-status{margin-top:18px;border-top:1px solid var(--line);padding-top:12px;font-size:13px;color:var(--sub)}
+@media(min-width:801px) and (max-width:970px){nav{gap:16px;font-size:14px}}
